@@ -53,9 +53,9 @@ Usage: #inline
 		<b>問題種類</b>：Informational Note <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"http://hl7.org/fhir/issue-type\">IssueType</a>#informational) </span>
 	</p>
 	<p>
-		<b>訊息種類</b>：B肝病毒量採檢日期大於抽血日 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-twniis-operationoutcome-values.html\">CDC-NIIS系統-系統回應訊息</a>#E00072) </span>
+		<b>訊息種類</b>：B肝病毒量檢驗日期小於抽血日 <span style=\"background: LightGoldenRodYellow; margin: 4px; border: 1px solid khaki\"> ( <a href=\"CodeSystem-twniis-operationoutcome-values.html\">CDC-NIIS系統-系統回應訊息</a>#E00079) </span>
 	</p>
 </div>"
 * issue.severity = #information
 * issue.code = #informational
-* issue.details = https://twniis.cdc.gov.tw/twniis/CodeSystem/twniis-operationoutcome-values#E00072 "B肝病毒量採檢日期大於抽血日"
+* issue.details = https://twniis.cdc.gov.tw/twniis/CodeSystem/twniis-operationoutcome-values#E00079 "B肝病毒量檢驗日期小於抽血日"

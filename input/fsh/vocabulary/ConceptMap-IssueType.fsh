@@ -196,38 +196,38 @@ Usage: #definition
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00069
-* group.element[=].display = "B肝病毒量採檢單位不存在"
+* group.element[+].code = #E00077
+* group.element[=].display = "B肝病毒量檢驗日期不得為未來日期"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00070
-* group.element[=].display = "B肝病毒量採檢日期不得為未來日期"
+* group.element[+].code = #E00078
+* group.element[=].display = "B肝病毒量檢驗日期異常"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00071
-* group.element[=].display = "B肝病毒量採檢日期異常"
+* group.element[+].code = #E00079
+* group.element[=].display = "B肝病毒量檢驗日期小於抽血日"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00072
-* group.element[=].display = "B肝病毒量採檢日期大於抽血日"
-* group.element[=].target.code = #processing
-* group.element[=].target.display = "Processing Failure"
-* group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00073
+* group.element[+].code = #E00080
 * group.element[=].display = "抗病毒藥物治療起日不得為未來日期"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00074
+* group.element[+].code = #E00081
 * group.element[=].display = "抗病毒藥物治療起日異常"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
-* group.element[+].code = #E00075
+* group.element[+].code = #E00082
 * group.element[=].display = "抗病毒藥物治療起日不得小於出生日"
+* group.element[=].target.code = #processing
+* group.element[=].target.display = "Processing Failure"
+* group.element[=].target.equivalence = #wider
+* group.element[+].code = #E00083
+* group.element[=].display = "B肝病毒量檢驗單位不存在"
 * group.element[=].target.code = #processing
 * group.element[=].target.display = "Processing Failure"
 * group.element[=].target.equivalence = #wider
