@@ -38,7 +38,7 @@ Usage: #definition
         </div>
         <div class=\"panel-body\">
             <div>
-                <p>全國性預防接種資訊登錄與上傳-用戶端(NIIS Client)建議應該(SHOULD)支援新增(create)本實作指引所定義的一個或多個Profile(s)；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。</p>
+                <p>全國性預防接種資訊登錄與上傳-用戶端(NIIS Client)必須(SHALL)支援新增(create)本實作指引所定義的一個或多個Profile(s)；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。</p>
                 <p>安全性：<br/>
                     (1)有關要求和建議，請參閱<a href=\"security.html\">安全性</a>。</p>
             </div>
@@ -129,7 +129,7 @@ Usage: #definition
     <hr />
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"Bundle1-1\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>Bundle</h4>
+            <h4 id=\"Bundle1-1\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>Bundle</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -139,7 +139,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -157,7 +157,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"DiagnosticReport1-2\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>DiagnosticReport</h4>
+            <h4 id=\"DiagnosticReport1-2\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>DiagnosticReport</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -167,7 +167,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -184,7 +184,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"Observation1-3\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>Observation</h4>
+            <h4 id=\"Observation1-3\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>Observation</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -194,7 +194,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -213,7 +213,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"Patient1-4\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>Patient</h4>
+            <h4 id=\"Patient1-4\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>Patient</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -223,7 +223,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -240,7 +240,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"Specimen1-5\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>Specimen</h4>
+            <h4 id=\"Specimen1-5\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>Specimen</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -250,7 +250,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -267,7 +267,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"Organization1-6\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>Organization</h4>
+            <h4 id=\"Organization1-6\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>Organization</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -277,7 +277,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
@@ -295,7 +295,7 @@ Usage: #definition
     </div>
     <div class=\"panel panel-default\">
         <div class=\"panel-heading\">
-            <h4 id=\"OperationOutcome1-7\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 應該（SHOULD）</span>OperationOutcome</h4>
+            <h4 id=\"OperationOutcome1-7\" class=\"panel-title\"><span style=\"float: right;\">預期的遵從度： 必須（SHALL）</span>OperationOutcome</h4>
         </div>
         <div class=\"panel-body\">
             <div class=\"container\">
@@ -305,7 +305,7 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>應該（SHOULD）</strong>支援 <code>create</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
                             <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>read</code>。</li>
                         </ul>
                     </div>
@@ -322,15 +322,13 @@ Usage: #definition
     </div>
 </div>"
 * rest.mode = #client
-* rest.documentation = "全國性預防接種資訊登錄與上傳-用戶端(NIIS Client)建議應該(SHOULD)支援新增(create)本實作指引所定義的一個或多個Profile(s)；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。"
+* rest.documentation = "全國性預防接種資訊登錄與上傳-用戶端(NIIS Client)必須(SHALL)支援新增(create)本實作指引所定義的一個或多個Profile(s)；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。"
 
 * rest.resource[+].type = #Bundle
-* rest.resource[=].conditionalCreate = true
-* rest.resource[=].conditionalUpdate = true
 * rest.resource[=].supportedProfile[0] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/bundle-request-reporting-niis"
 * rest.resource[=].supportedProfile[+] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/bundle-response-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -346,7 +344,7 @@ Usage: #definition
 * rest.resource[+].type = #DiagnosticReport
 * rest.resource[=].profile = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/diagnosticReport-reporting-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -364,7 +362,7 @@ Usage: #definition
 * rest.resource[=].supportedProfile[+] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/observation-HBeAg-reporting-niis"
 * rest.resource[=].supportedProfile[+] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/observation-MRAntibody-reporting-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -380,7 +378,7 @@ Usage: #definition
 * rest.resource[+].type = #Patient
 * rest.resource[=].profile = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/patient-reporting-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -396,7 +394,7 @@ Usage: #definition
 * rest.resource[+].type = #Specimen
 * rest.resource[=].profile = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/specimen-reporting-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -413,7 +411,7 @@ Usage: #definition
 * rest.resource[=].supportedProfile[0] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/organization-hosp-reporting-niis"
 * rest.resource[=].supportedProfile[+] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/organization-specco-reporting-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
@@ -429,7 +427,7 @@ Usage: #definition
 * rest.resource[+].type = #OperationOutcome
 * rest.resource[=].profile = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/operationoutcome-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHOULD
+* rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT

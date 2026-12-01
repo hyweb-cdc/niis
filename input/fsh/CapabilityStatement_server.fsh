@@ -44,7 +44,7 @@ Usage: #definition
                     (3)回傳適當狀態碼，包括Status 400無效參數(invalid parameter)、Status 401/4xx未經授權的請求(unauthorized request)、Status 403未充分授權的資料存取範圍(insufficient permission scope)、Status 404未知的resource(unknown resource)；<br/>
                     (4)支援JSON格式；<br/>
                     (5)可識別每個新增到Server的實例(instance)之meta.profile是否為NIIS Profiles Defining URL，並確認實例是否依循Profile製作。</p>
-                <p>全國性預防接種資訊登錄與上傳-伺服端建議應該(SHOULD)支援XML格式。</p>
+                <p>全國性預防接種資訊登錄與上傳-伺服端建議應該(SHOULD)支援XML格式；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。</p>
                 <p>安全性：<br/>
                     (1)有關要求和建議，請參閱<a href=\"security.html\">安全性</a>。</p>
             </div>
@@ -72,17 +72,17 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-bundle-request-reporting-niis.html\">合約院所上傳檢驗報告(Bundle Request Reporting NIIS)</a><br />
                         &#160;&#160;<a href=\"StructureDefinition-bundle-response-niis.html\">CDC回覆合約院所上傳/修改/刪除(Bundle Response NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#DiagnosticReport1-2\">DiagnosticReport</a></td>
                     <td><a href=\"StructureDefinition-diagnosticReport-reporting-niis.html\">檢驗報告(DiagnosticReport Reporting NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#Observation1-3\">Observation</a></td>
@@ -91,25 +91,25 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-observation-HBeAg-reporting-niis.html\">HBeAg檢驗檢查(Observation HBeAg Reporting NIIS)</a><br />
                         &#160;&#160;<a href=\"StructureDefinition-observation-MRAntibody-reporting-niis.html\">麻疹／德國麻疹抗體檢驗檢查(Observation MRAntibody Reporting NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#Patient1-4\">Patient</a></td>
                     <td><a href=\"StructureDefinition-patient-reporting-niis.html\">個案資料(Patient Reporting NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#Specimen1-5\">Specimen</a></td>
                     <td><a href=\"StructureDefinition-specimen-reporting-niis.html\">檢驗檢體(Specimen Reporting NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#Organization1-6\">Organization</a></td>
@@ -117,15 +117,15 @@ Usage: #definition
                         &#160;&#160;<a href=\"StructureDefinition-organization-hosp-reporting-niis.html\">合約院所(Organization Hosp Reporting NIIS)</a><br />
                         &#160;&#160;<a href=\"StructureDefinition-organization-specco-reporting-niis.html\">採檢單位(Organization Specimen Collection Reporting NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
+                    <td class=\"text-center\"></td>
                 </tr>
                 <tr>
                     <td><a href=\"#OperationOutcome1-7\">OperationOutcome</a></td>
                     <td><a href=\"StructureDefinition-operationoutcome-niis.html\">系統回應訊息(OperationOutcome NIIS)</a></td>
                     <td class=\"text-center\">y</td>
-                    <td class=\"text-center\">y</td>
+                    <td class=\"text-center\"></td>
                     <td class=\"text-center\"></td>
                     <td class=\"text-center\"></td>
                 </tr>
@@ -145,8 +145,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
-                            <li>支援 conditional create 及 conditional update。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -173,7 +173,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -199,7 +200,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -227,7 +229,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -253,7 +256,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -279,7 +283,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>update</code>, <code>read</code>, <code>delete</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>update</code>, <code>read</code>, <code>delete</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -306,7 +311,8 @@ Usage: #definition
                     </div>
                     <div class=\"col-lg-5\"><span class=\"lead\">能力摘要</span><br />
                         <ul>
-                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>, <code>read</code>。</li>
+                            <li><strong>必須（SHALL）</strong>支援 <code>create</code>。</li>
+                            <li><strong>不應該（SHOULD-NOT）</strong>支援 <code>read</code>。</li>
                         </ul>
                     </div>
                 </div>
@@ -322,24 +328,22 @@ Usage: #definition
     </div>
 </div>"
 * rest.mode = #server
-* rest.documentation = "全國性預防接種資訊登錄與上傳-伺服端(NIIS Server)必須(SHALL)：(1)支援本實作指引中所有profiles；(2)根據FHIR規範實作RESTful；(3)回傳適當狀態碼，包括Status 400無效參數(invalid parameter)、Status 401/4xx未經授權的請求(unauthorized request)、Status 403未充分授權的資料存取範圍(insufficient permission scope)、Status 404未知的resource(unknown resource)；(4)支援JSON格式；(5)可識別每個新增到Server的實例(instance)之meta.profile是否為NIIS Profiles Defining URL，並確認實例是否依循Profile製作。全國性預防接種資訊登錄與上傳-伺服端建議應該(SHOULD)支援XML格式。"
+* rest.documentation = "全國性預防接種資訊登錄與上傳-伺服端(NIIS Server)必須(SHALL)：(1)支援本實作指引中所有profiles；(2)根據FHIR規範實作RESTful；(3)回傳適當狀態碼，包括Status 400無效參數(invalid parameter)、Status 401/4xx未經授權的請求(unauthorized request)、Status 403未充分授權的資料存取範圍(insufficient permission scope)、Status 404未知的resource(unknown resource)；(4)支援JSON格式；(5)可識別每個新增到Server的實例(instance)之meta.profile是否為NIIS Profiles Defining URL，並確認實例是否依循Profile製作。全國性預防接種資訊登錄與上傳-伺服端建議應該(SHOULD)支援XML格式；不應該(SHOULD-NOT)支援讀取(read)、修改(update)及刪除(delete)。"
 
 * rest.resource[+].type = #Bundle
-* rest.resource[=].conditionalCreate = true
-* rest.resource[=].conditionalUpdate = true
 * rest.resource[=].supportedProfile[0] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/bundle-request-reporting-niis"
 * rest.resource[=].supportedProfile[+] = "https://twniis.cdc.gov.tw/twniis/StructureDefinition/bundle-response-niis"
 * rest.resource[=].interaction[0].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -349,13 +353,13 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -367,13 +371,13 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -383,13 +387,13 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -399,13 +403,13 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -416,13 +420,13 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #update
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #delete
 * rest.resource[=].referencePolicy = #resolves
 
@@ -432,6 +436,6 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHALL
 * rest.resource[=].interaction[=].code = #create
 * rest.resource[=].interaction[+].extension.url = "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation"
-* rest.resource[=].interaction[=].extension.valueCode = #SHALL
+* rest.resource[=].interaction[=].extension.valueCode = #SHOULD-NOT
 * rest.resource[=].interaction[=].code = #read
 * rest.resource[=].referencePolicy = #resolves

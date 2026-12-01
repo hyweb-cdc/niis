@@ -4,8 +4,8 @@
   "type": "fhir.template",
   "license": "CC0-1.0",
   "description": "FHIR Template",
-  "base": "fhir2.base.template",
+  "base": "fhir.base.template",
   "dependencies": {
-    "fhir2.base.template": "current"
+    "fhir.base.template": "current"
   }
 }
